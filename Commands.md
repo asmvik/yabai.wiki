@@ -312,9 +312,6 @@ You can also toggle some other window properties.
 # toggle whether the focused window should be tiled (only on bsp spaces)
 yabai -m window --toggle float
 
-# toggle whether the focused window should have a border
-yabai -m window --toggle border
-
 # toggle whether the focused window should be shown on all spaces
 yabai -m window --toggle sticky
 ```
