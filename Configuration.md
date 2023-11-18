@@ -124,9 +124,6 @@ yabai -m config mouse_follows_focus on
 yabai allows modifying the way macOS presents windows. 
 
 ```sh
-# floating windows are always on top (default: off)
-yabai -m config window_topmost on
-
 # modify window shadows (default: on, options: on, off, float)
 # example: show shadows only for floating windows
 yabai -m config window_shadow float
