@@ -1,4 +1,4 @@
-A codesigned binary release of yabai can be installed using the yabai [installer script](https://github.com/koekeishiya/yabai/blob/master/scripts/install.sh); it will always point at the latest release version.
+A codesigned binary release can be installed using the yabai [installer script](https://github.com/koekeishiya/yabai/blob/master/scripts/install.sh); it will always point at the latest release version.
 
 ```sh
 # install yabai binary into /usr/local/bin and man page yabai.1 into /usr/local/man/man1
