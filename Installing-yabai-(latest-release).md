@@ -25,7 +25,7 @@ yabai --start-service
 
 ### Updating to the latest release
 
-To update yabai to the latest version, simply upgrade it with the yabai installer script or Homebrew and [reconfigure the scripting addition](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition) again:
+To update yabai to the latest version, simply upgrade it with the yabai installer script or Homebrew (depending on the original installation method) and [reconfigure the scripting addition](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition) again:
 
 ```sh
 # stop yabai
