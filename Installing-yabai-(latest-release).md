@@ -1,4 +1,14 @@
-A codesigned binary release of yabai can be installed using Homebrew from the tap `koekeishiya/formulae`.
+A codesigned binary release of yabai can be installed using the yabai [installer script](https://github.com/koekeishiya/yabai/blob/master/scripts/install.sh); it will always point at the latest release version.
+
+```sh
+# install yabai binary into /usr/local/bin and man page yabai.1 into /usr/local/man/man1
+curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin
+
+# install yabai binary into ~/Software/bin and man page yabai.1 into ~/Software/man
+curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin ~/Software/bin ~/Software/man
+```
+
+Alternatively, Homebrew can also be used from the tap `koekeishiya/formulae`.
 
 ```sh
 brew install koekeishiya/formulae/yabai
@@ -15,13 +25,18 @@ yabai --start-service
 
 ### Updating to the latest release
 
-To update yabai to the latest version, simply upgrade it with Homebrew and [reconfigure the scripting addition](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition) again:
+To update yabai to the latest version, simply upgrade it with the yabai installer script or Homebrew and [reconfigure the scripting addition](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition) again:
 
 ```sh
 # stop yabai
 yabai --stop-service
 
-# upgrade yabai
+# upgrade yabai with installer script -- (with or without directory override)
+curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin
+
+# or
+
+# upgrade yabai with homebrew
 brew upgrade yabai
 
 # start yabai
