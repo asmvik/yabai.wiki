@@ -64,6 +64,11 @@ sudo visudo -f /private/etc/sudoers.d/yabai
 <user> ALL=(root) NOPASSWD: sha256:<hash> <yabai> --load-sa
 ```
 
+If you know what you are doing, the following one-liner can be used to update the sudoers file correctly:
+```
+echo "$(whoami) ALL=(root) NOPASSWD: sha256:$(shasum -a 256 $(which yabai) | cut -d " " -f 1) $(which yabai) --load-sa" | sudo tee /private/etc/sudoers.d/yabai
+```
+
 After the above edit has been made, add the command to load the scripting addition at the top of your yabairc config file
 
 ```
