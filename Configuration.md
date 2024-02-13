@@ -148,7 +148,23 @@ yabai -m config external_bar main:20:0
 yabai -m config external_bar all:20:20
 ``` 
 
-You can turn on autohiding of the macOS menubar so that it only shows up when you move your cursor to access it: System Preferences -> General -> Automatically hide and show the menu bar.
+You can turn on autohiding of the macOS menubar so that it only shows up when you move your cursor to access it: 
+
+```
+macOS Big Sur:
+System Preferences -> General -> Automatically hide and show the menu bar.
+
+macOS Monterey:
+System Preferences -> Dock & Menu bar -> Select Dock & Menu bar in left sidebar
+
+macOS Ventura:
+System Settings -> Desktop & Dock -> Scroll down to the Menu Bar heading
+
+macOS Sonoma:
+System Settings -> Control Centre -> Scroll down to "Automatically Hide and Show the menu bar"
+```
+
+In yabai v6.0.12+ you can also completely disable the menubar using `yabai -m config menubar_opacity 0.0`regardless this setting.
 
 [docs-config]: https://github.com/koekeishiya/yabai/blob/master/doc/yabai.asciidoc#config
 [gh-uebersicht]: https://github.com/felixhageloh/uebersicht
