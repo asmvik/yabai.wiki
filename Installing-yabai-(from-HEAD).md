@@ -65,7 +65,7 @@ sudo visudo -f /private/etc/sudoers.d/yabai
 #  replace <yabai> with the path to the yabai binary (output of: which yabai).
 #  replace <user> with your username (output of: whoami). 
 #  replace <hash> with the sha256 hash of the yabai binary (output of: shasum -a 256 $(which yabai)).
-#   this hash must be updated manually after running brew upgrade.
+#   this hash must be updated manually after upgrading yabai.
 
 <user> ALL=(root) NOPASSWD: sha256:<hash> <yabai> --load-sa
 ```
