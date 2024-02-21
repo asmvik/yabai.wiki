@@ -4,8 +4,8 @@ A codesigned binary release can be installed using the yabai [installer script](
 # install yabai binary into /usr/local/bin and man page yabai.1 into /usr/local/man/man1
 curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin
 
-# install yabai binary into ~/Software/bin and man page yabai.1 into ~/Software/man
-curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin ~/Software/bin ~/Software/man
+# install yabai binary into ~/.local/bin and man page yabai.1 into ~/.local/man
+curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin ~/.local/bin ~/.local/man
 ```
 
 Alternatively, Homebrew can also be used from the tap `koekeishiya/formulae`.
@@ -59,7 +59,7 @@ sudo visudo -f /private/etc/sudoers.d/yabai
 #  replace <yabai> with the path to the yabai binary (output of: which yabai).
 #  replace <user> with your username (output of: whoami). 
 #  replace <hash> with the sha256 hash of the yabai binary (output of: shasum -a 256 $(which yabai)).
-#   this hash must be updated manually after running brew upgrade.
+#   this hash must be updated manually after upgrading yabai.
 
 <user> ALL=(root) NOPASSWD: sha256:<hash> <yabai> --load-sa
 ```
