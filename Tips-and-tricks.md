@@ -155,8 +155,14 @@ If Emacs is still not recognized by yabai, try enabling menu-bar-mode.
 
 ### Flash highlight to identify focused window 
 
+The following command can be bound to a hotkey to identify the focused window on demand.
 ```
 yabai -m window --opacity 0.1 && sleep $(yabai -m config window_opacity_duration) && yabai -m window --opacity 0.0
+```
+
+The following signal can be added to your yabai config to automatically flash the focused window when focus changes.
+```
+yabai -m signal --add label="flash_focus" event="window_focused" action="yabai -m window --opacity 0.1 && sleep $(yabai -m config window_opacity_duration) && yabai -m window --opacity 0.0"
 ```
 
 ### Constrain space focus to current display with optional cycling
