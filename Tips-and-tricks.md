@@ -162,7 +162,7 @@ yabai -m window --opacity 0.1 && sleep $(yabai -m config window_opacity_duration
 
 The following signal can be added to your yabai config to automatically flash the focused window when focus changes.
 ```
-yabai -m signal --add label="flash_focus" event="window_focused" action="yabai -m window --opacity 0.1 && sleep $(yabai -m config window_opacity_duration) && yabai -m window --opacity 0.0"
+yabai -m signal --add label="flash_focus" event="window_focused" action="yabai -m window \$YABAI_WINDOW_ID --opacity 0.1 && sleep $(yabai -m config window_opacity_duration) && yabai -m window \$YABAI_WINDOW_ID --opacity 0.0"
 ```
 
 ### Constrain space focus to current display with optional cycling
