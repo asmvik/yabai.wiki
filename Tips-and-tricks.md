@@ -153,6 +153,12 @@ If Emacs is still not recognized by yabai, try enabling menu-bar-mode.
 (menu-bar-mode t)
 ```
 
+### Flash highlight to identify focused window 
+
+```
+yabai -m window --opacity 0.1 && sleep $(yabai -m config window_opacity_duration) && yabai -m window --opacity 0.0
+```
+
 ### Constrain space focus to current display with optional cycling
 
 Focus next space of current display. No-op if the current space is the last space of its display.
