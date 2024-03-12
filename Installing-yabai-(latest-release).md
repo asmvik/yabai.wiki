@@ -14,7 +14,18 @@ Alternatively, Homebrew can also be used from the tap `koekeishiya/formulae`.
 brew install koekeishiya/formulae/yabai
 ```
 
-Open `System Preferences.app` and navigate to `Security & Privacy`, then `Privacy`, then `Accessibility`. Click the lock icon at the bottom and enter your password to allow changes to the list. Starting with `yabai --start-service` will prompt the user to allow `yabai` accessibility permissions. Check the box next to `yabai` to allow accessibility permissions.
+**macOS Big Sur:**
+
+Open `System Preferences.app` and navigate to `Security & Privacy`, then `Privacy`, then `Accessibility`.
+Click the lock icon at the bottom and enter your password to allow changes to the list.
+
+**macOS Ventura and above:**
+
+Open `System Settings.app` and navigate to `Privacy & Security`, then `Accessibility`.
+Click the + button at the bottom left of the list view and enter your password to allow changes to the list.
+
+Starting with `yabai --start-service` will prompt the user to allow `yabai` accessibility permissions.
+Check the box next to `yabai` to allow accessibility permissions.
 
 If you disabled System Integrity Protection; [configure the scripting addition](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition). Afterwards simply start yabai. 
 
