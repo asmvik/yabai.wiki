@@ -52,7 +52,8 @@ export YABAI_CERT=
 # stop yabai
 yabai --stop-service
 
-# reinstall yabai
+# reinstall yabai (remove old service file because homebrew changes binary path)
+yabai --uninstall-service
 brew reinstall koekeishiya/formulae/yabai
 codesign -fs "${YABAI_CERT:-yabai-cert}" "$(brew --prefix yabai)/bin/yabai"
 
