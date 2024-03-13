@@ -47,7 +47,8 @@ curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/insta
 
 # or
 
-# upgrade yabai with homebrew
+# upgrade yabai with homebrew (remove old service file because homebrew changes binary path)
+yabai --uninstall-service
 brew upgrade yabai
 
 # start yabai
