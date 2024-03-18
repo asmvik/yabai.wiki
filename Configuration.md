@@ -2,7 +2,7 @@ A short and concise overview of options available with your current installation
 
 ### Configuration file
 
-The per-user yabai configuration file is just a shell script that's ran before yabai launches. It is executed using `/usr/bin/env sh -c <config_file>` if the exec-bit is set, or interpreted using `/usr/bin/env sh <config_file>`if not. It must be placed at one of the following places (in order):
+The per-user yabai configuration file is just a shell script that's ran before yabai launches. It is executed using `/usr/bin/env sh -c <config_file>` if the exec-bit is set, or interpreted using `/usr/bin/env sh <config_file>` if not. It must be placed at one of the following places (in order):
 
  - `$XDG_CONFIG_HOME/yabai/yabairc`
  - `$HOME/.config/yabai/yabairc`
