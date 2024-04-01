@@ -1,6 +1,6 @@
-A short and concise overview of commands available with your current installation is available using `man yabai` or for the current development version as a [&rightarrow;&nbsp;rendered document][docs-display].
-
 This wiki page aims to explain some of the available commands in detail. 
+
+A short and concise overview of all commands available with your current installation is available using `man yabai` or for the current development version as a [&rightarrow;&nbsp;rendered document][docs-display].
 
 ### Message passing interface
 
