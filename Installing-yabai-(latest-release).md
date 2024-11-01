@@ -81,7 +81,8 @@ If you know what you are doing, the following one-liner can be used to update th
 echo "$(whoami) ALL=(root) NOPASSWD: sha256:$(shasum -a 256 $(which yabai) | cut -d " " -f 1) $(which yabai) --load-sa" | sudo tee /private/etc/sudoers.d/yabai
 ```
 
-After the above edit has been made, add the command to load the scripting addition at the top of your yabairc config file
+After the above edit has been made, add the command to load the scripting addition at the top of your yabairc config file.  
+This file may not yet exist, and you can read about how to create it and configure yabai [here](https://github.com/koekeishiya/yabai/wiki/Configuration#configuration-file)
 
 ```
 # for this to work you must configure sudo such that
