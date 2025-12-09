@@ -1,17 +1,17 @@
-A codesigned binary release can be installed using the yabai [installer script](https://github.com/koekeishiya/yabai/blob/master/scripts/install.sh); it will always point at the latest release version.
+A codesigned binary release can be installed using the yabai [installer script](https://github.com/asmvik/yabai/blob/master/scripts/install.sh); it will always point at the latest release version.
 
 ```sh
 # install yabai binary into /usr/local/bin and man page yabai.1 into /usr/local/man/man1
-curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin
+curl -L https://raw.githubusercontent.com/asmvik/yabai/master/scripts/install.sh | sh /dev/stdin
 
 # install yabai binary into ~/.local/bin and man page yabai.1 into ~/.local/man
-curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin ~/.local/bin ~/.local/man
+curl -L https://raw.githubusercontent.com/asmvik/yabai/master/scripts/install.sh | sh /dev/stdin ~/.local/bin ~/.local/man
 ```
 
-Alternatively, Homebrew can also be used from the tap `koekeishiya/formulae`.
+Alternatively, Homebrew can also be used from the tap `asmvik/formulae`.
 
 ```sh
-brew install koekeishiya/formulae/yabai
+brew install asmvik/formulae/yabai
 ```
 
 **macOS Big Sur:**
@@ -27,7 +27,7 @@ Click the + button at the bottom left of the list view and enter your password t
 Starting with `yabai --start-service` will prompt the user to allow `yabai` accessibility permissions.
 Check the box next to `yabai` to allow accessibility permissions.
 
-If you disabled System Integrity Protection; [configure the scripting addition](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition). Afterwards simply start yabai. 
+If you disabled System Integrity Protection; [configure the scripting addition](https://github.com/asmvik/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition). Afterwards simply start yabai. 
 
 ```sh
 # start yabai
@@ -36,14 +36,14 @@ yabai --start-service
 
 ### Updating to the latest release
 
-To update yabai to the latest version, simply upgrade it with the yabai installer script or Homebrew (depending on the original installation method) and [reconfigure the scripting addition](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition) again:
+To update yabai to the latest version, simply upgrade it with the yabai installer script or Homebrew (depending on the original installation method) and [reconfigure the scripting addition](https://github.com/asmvik/yabai/wiki/Installing-yabai-(latest-release)#configure-scripting-addition) again:
 
 ```sh
 # stop yabai
 yabai --stop-service
 
 # upgrade yabai with installer script -- (with or without directory override)
-curl -L https://raw.githubusercontent.com/koekeishiya/yabai/master/scripts/install.sh | sh /dev/stdin
+curl -L https://raw.githubusercontent.com/asmvik/yabai/master/scripts/install.sh | sh /dev/stdin
 
 # or
 
@@ -82,7 +82,7 @@ echo "$(whoami) ALL=(root) NOPASSWD: sha256:$(shasum -a 256 $(which yabai) | cut
 ```
 
 After the above edit has been made, add the command to load the scripting addition at the top of your yabairc config file.  
-This file may not yet exist, and you can read about how to create it and configure yabai [here](https://github.com/koekeishiya/yabai/wiki/Configuration#configuration-file)
+This file may not yet exist, and you can read about how to create it and configure yabai [here](https://github.com/asmvik/yabai/wiki/Configuration#configuration-file)
 
 ```
 # for this to work you must configure sudo such that
