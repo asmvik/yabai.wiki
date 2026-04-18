@@ -6,7 +6,7 @@ System Integrity Protection protects some files and directories from being modif
 
 The following features of yabai require System Integrity Protection to be (partially) disabled:
 
-* focus/move/swap/create/destroy space
+* move/swap/create/destroy space
 * remove window shadows
 * enable window transparency
 * enable window animations
